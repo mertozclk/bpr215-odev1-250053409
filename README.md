@@ -9,4 +9,4 @@
 - Öğrenci No: 250053409
 - Program: Bilgisayar Programcılığı
 - GitHub Kullanıcı Adı: mertozclk
-- GitHub Repo Linki: https://github.com/mertozclk/BPR215_Odev1
+- GitHub Repo Linki: https://github.com/mertozclk/bpr215-odev1-250053409
